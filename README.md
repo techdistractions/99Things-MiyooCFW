@@ -1,5 +1,5 @@
 # 99Things! — MiyooCFW
-
+<img width="640" height="480" alt="quick-game-7x7" src="https://github.com/user-attachments/assets/d300b7de-6879-4559-9af6-8ee13d217754" /><p>
 A native MiyooCFW handheld remix of the original DOS puzzle game **99Things!** ([4am.org/99](https://4am.org/99)).
 
 Find matching things hidden across colourful puzzle boards, with five artwork packs, music, sound effects, timed challenges and persistent records.
