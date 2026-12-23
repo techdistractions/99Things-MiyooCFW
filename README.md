@@ -1,3 +1,4 @@
+
 # 99Things! — MiyooCFW
 A native MiyooCFW handheld remix of the original DOS puzzle game **99Things!** ([4am.org/99](https://4am.org/99)).
 
@@ -7,6 +8,12 @@ Find matching things hidden across colourful puzzle boards, with five artwork pa
 
 <img width="320" height="240" alt="Main Menu" src="https://github.com/user-attachments/assets/5ef0c2ea-a6f0-4ac1-aebe-c89157152101" />
 <img width="320" height="240" alt="7x7 Quick Game" src="https://github.com/user-attachments/assets/97737442-42ad-4d02-b2e7-6bfef83543b2" />
+<img width="320" height="240" alt="ALT artwork" src="https://github.com/user-attachments/assets/c84bce29-809c-4004-ac7c-924fd9623848" />
+<img width="320" height="240" alt="99 Things mode" src="https://github.com/user-attachments/assets/60dbe44e-3447-4bae-8e44-39f82c5db6fe" />
+
+
+## Video Capture
+https://github.com/user-attachments/assets/358e6ba3-8f2b-4d5a-859f-1889fe952979
 
 
 ## Download and installation
