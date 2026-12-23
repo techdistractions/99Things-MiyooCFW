@@ -1,0 +1,14 @@
+*.gpe
+*.o
+*.pcm
+*.wav
+*.ogg
+GAME.DAT
+GAME.DAT.*
+99things.dat
+99things.log
+__pycache__/
+.venv/
+encode_adpcm
+test_adpcm
+.DS_Store
