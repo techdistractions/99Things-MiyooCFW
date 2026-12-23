@@ -1,8 +1,21 @@
 # 99Things! — MiyooCFW
-<img width="640" height="480" alt="quick-game-7x7" src="https://github.com/user-attachments/assets/d300b7de-6879-4559-9af6-8ee13d217754" /><p>
 A native MiyooCFW handheld remix of the original DOS puzzle game **99Things!** ([4am.org/99](https://4am.org/99)).
 
 Find matching things hidden across colourful puzzle boards, with five artwork packs, music, sound effects, timed challenges and persistent records.
+
+## Screenshots
+
+Photographed on a real Powkiddy Q90 running MiyooCFW.
+
+| Main menu | 99Things game setup |
+| :---: | :---: |
+| ![Main menu](screenshots/main-menu.png) | ![99Things game setup](screenshots/99things-setup.png) |
+| **Quick Game — 4×4** | **Quick Game — 7×7** |
+| ![Quick Game 4×4](screenshots/quick-game-4x4.png) | ![Quick Game 7×7](screenshots/quick-game-7x7.png) |
+
+**99Things — 11×9, four-board game**
+
+<img src="screenshots/99things-game.png" alt="99Things four-board gameplay" width="640">
 
 ## Download and installation
 
