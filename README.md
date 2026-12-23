@@ -5,17 +5,9 @@ Find matching things hidden across colourful puzzle boards, with five artwork pa
 
 ## Screenshots
 
-Photographed on a real Powkiddy Q90 running MiyooCFW.
+<img width="320" height="240" alt="Main Menu" src="https://github.com/user-attachments/assets/5ef0c2ea-a6f0-4ac1-aebe-c89157152101" />
+<img width="320" height="240" alt="7x7 Quick Game" src="https://github.com/user-attachments/assets/97737442-42ad-4d02-b2e7-6bfef83543b2" />
 
-| Main menu | 99Things game setup |
-| :---: | :---: |
-| ![Main menu](screenshots/main-menu.png) | ![99Things game setup](screenshots/99things-setup.png) |
-| **Quick Game — 4×4** | **Quick Game — 7×7** |
-| ![Quick Game 4×4](screenshots/quick-game-4x4.png) | ![Quick Game 7×7](screenshots/quick-game-7x7.png) |
-
-**99Things — 11×9, four-board game**
-
-<img src="screenshots/99things-game.png" alt="99Things four-board gameplay" width="640">
 
 ## Download and installation
 
