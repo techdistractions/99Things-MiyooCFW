@@ -1,0 +1,16 @@
+game_song0.pcm: 1459862 samples, SNR 43.3 dB
+game_song1.pcm: 1568000 samples, SNR 44.1 dB
+game_song10.pcm: 882882 samples, SNR 37.5 dB
+game_song11.pcm: 882882 samples, SNR 33.0 dB
+game_song12.pcm: 882882 samples, SNR 38.1 dB
+game_song13.pcm: 798210 samples, SNR 37.6 dB
+game_song14.pcm: 882882 samples, SNR 40.2 dB
+game_song2.pcm: 1411200 samples, SNR 43.8 dB
+game_song3.pcm: 1365677 samples, SNR 43.8 dB
+game_song4.pcm: 1344000 samples, SNR 45.5 dB
+game_song5.pcm: 882882 samples, SNR 39.1 dB
+game_song6.pcm: 882882 samples, SNR 37.4 dB
+game_song7.pcm: 882882 samples, SNR 33.9 dB
+game_song8.pcm: 882882 samples, SNR 39.4 dB
+game_song9.pcm: 882882 samples, SNR 36.4 dB
+menu_song.pcm: 1978988 samples, SNR 24.0 dB

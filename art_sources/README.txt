@@ -1,0 +1,1 @@
+Fluent Emoji Flat: https://github.com/microsoft/fluentui-emoji (MIT; original license not included in supplied archive). Simple Icons 16.41.0 and CoreUI Icons 3.1.0: see included licenses. Brand marks remain subject to trademark rights.

@@ -1,0 +1,62 @@
+P007: corrected alternative extraction using measured divider positions; centered adaptive Quick Game grids 4–7; 99Things 26px grid retained. Menu includes Quick, 99Things, Custom, Settings, Exit; board counts, five difficulty presets, custom counts/rotation/style, timer, clear found, music mode and volumes, artwork. Prototype styles/audio retained, no full SMS animation or completion parity yet. 180-second safety timeout. ARM build and asset checks only; hardware test required.
+
+Timer revision: 31px wide, two rows of 12px digits, white minutes/cyan seconds, enlarged infinity. Target icon moved down 5px; name and target count down 2px. Quick Game HUD widening deferred.
+
+P008: native-size HUD bitmap fonts for timer, counters, board digits and adaptive vertical names. Thin strokes and distinct 5x7 letter/digit skeletons; generated bitmaps included. Existing layout, menus, artwork and timeout unchanged. ARM build checked; hardware readability not yet tested.
+
+P009: standalone 99things.gpe; no launcher, watchdog, 180-second timeout or routine logging. Normal exit restores console keyboard mode and framebuffer, closes audio/input and unmaps framebuffer. Both packs have independent HUD aliases (198 entries, maximum 10 characters); canonical names and sprites unchanged. HUD fonts/layout unchanged. Direct GMenu2X launch and exit require hardware testing.
+Build: clang --target=arm-linux-gnueabi -march=armv5te -marm -O2 -ffreestanding -fno-builtin -fno-stack-protector -nostdlib -static -fuse-ld=lld -Wl,-e,_start prototype.c -o 99things.gpe
+
+P010: active VT discovery, raw termios, mediumraw keyboard, KD_GRAPHICS and cursor hide; restore console on normal exit. Block SIGTTIN/SIGTTOU for launcher job control. No shell or watchdog. Hardware validation pending.
+
+P011: third pack, HUD spacing and default colours, menu glyphs, embedded supplied music, original generated sound effects dedicated CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Supplied music licence unverified. Hardware testing pending.
+
+P012: original supplied 4am logo embedded on main menu right, with exact caption 2027 4am.org/99. No gameplay or audio changes.
+
+P013: segmented title, ALSA PCM fallback and OSS negotiation; Settings shows audio backend. Hardware untested.
+
+P014: Audio Test screen with per-device stage/error, mixer device open status, negotiated rate/channels, write result, retry and independent test tone. Expanded ALSA rates and buffer constraints. No hardware playback verification.
+
+P015: corrected ARM32 ALSA SW_PARAMS ABI from 108 to 104 bytes, set protocol version and corrected boundary calculation. Hardware verification pending.
+
+P016: queue-aware ALSA refill, retained partial writes, 10ms service intervals, reduced mixer gain. Hardware audio quality unverified.
+
+P017: selectable BLACK/WHITE/IVORY HUD theme (default IVORY), contrasting text and target outline, Settings layout expanded. Session-only setting. P016 audio unchanged. Hardware testing pending.
+
+P018: dark solid light-theme counters and name; 11 redesigned original CC0 layered effects with pitch sweeps, percussion and arpeggios. Music bytes and audio backend unchanged. Hardware testing pending.
+
+P019: skip entire cleared tile before background and artwork rendering; cursor remains independent. Original CC0 arcade percussion and jazz chord effects, compressed envelopes, increased FX gain and reduced music gain for headroom. Music samples unchanged. Hardware testing pending.
+
+P020: START (Linux Enter) pauses/resumes; Back from pause returns to menu. Animated hourglass and trophy, completion statistics, active-frame elapsed time, target completion jingle priority. Custom chooser: 15–90 types in steps of five, 1–4 boards, 1–4 rotations, 1–9 styles, timed and clear found toggles. Generation guarantees every selected type occurs and shuffles board positions. Custom range is a provisional design choice, not verified against historical DOS/SMS source. Hardware testing pending.
+
+P021: unified setup choosers, sliders, checkboxes, animated start icons; custom 4x4 through 11x9, single board for small grids, provisional 5 to grid capacity (small) and 15 to 90 (99) type limits. Quick and 99 setup difficulty/timed/clear options. Hardware testing pending.
+
+P022: removed audio diagnostic menu and status text; 40x40 branding bottom right, caption retained, main menu spaced vertically, OG REMIX default. Audio backend unchanged. Hardware testing pending.
+
+P023: Quick and 99Things difficulty summary in two normal-size menu-font rows directly below chooser; Quick count capped to grid capacity. Subsequent controls shifted down; other pages unchanged. Hardware testing pending.
+
+P024: 7x7 Quick and Custom grids left-aligned, 89px horizontal HUD, 44px target icon, horizontal names/timer/counters, theme support and cursor guides. Other sizes unchanged. Hardware testing pending.
+
+P025: shared wide HUD for 4–7 grids, white default, black option, solid timer digits, contrast and miss gradient, visible row marker. Hardware testing pending.
+
+P026: animated menu background and rotating art, corrected N, pink narrow misses box, seed replay and versioned settings/records file beside executable. Records browser displays one record at a time; shoulder switches mode, left/right difficulty, up/down record, A replays. Capacity 256 records; no eviction. Hardware testing pending.
+
+P027: six-row paged records list, details/replay, hidden numeric seed, grades computed from existing record data. Speed A <=2 seconds per cell, B <=4; accuracy A zero misses, B <=10% of cells; streak A full puzzle, B >=half. Otherwise C. Best remains fastest completion. GAME.DAT retains P026 binary format; legacy file removed only after successful save. Launcher PNG supplied separately; automatic recognition depends on firmware. Hardware testing pending.
+P028: player initials, top three scores, time/miss ordering, legacy migration, completion entry. Hardware testing pending.
+P029: five original synthesized 32-bar gameplay loops, cyclic selection, music ducking, replay on A after score confirmation, pink wide misses and stronger counter colors. Removed gameplay space music toggle and reset music on start; ALSA suspended write recovery. Hardware untested. Existing saved music mode retained; choose ALL or GAME to hear tracks.
+Also fixed shared pending variable between high score entry and PCM queue; independent state now.
+
+P030: 15 gameplay tracks; ten imported WAVs converted to 22050 Hz mono signed 8-bit PCM with 3500 Hz lowpass. Assembly incbin avoids slow C array compilation. Build with sh build.sh. Hardware playback and imported loop boundaries untested; original licence declaration not included in supplied ZIP.
+
+P031: EMOJI and ICONIC, 99 assets each. Existing pack IDs preserved; new IDs 3 and 4.
+
+P032: All 16 music streams use independent 256-sample IMA ADPCM blocks.
+Original P031 music was signed 8-bit PCM (not 16-bit); therefore the actual
+compression ratio is about 1.94:1, not 4:1. Mixer gains and sample counts
+are preserved. Effects remain unchanged. Build with sh build.sh.
+Original PCM inputs are retained for regeneration. compress_music.py is a
+one-time migration from P031; encode_adpcm.c can regenerate individual blocks.
+Host decoder checks are recorded in ADPCM_TEST.txt. Hardware test pending.
+
+P033: contrast remix of EMOJI and ICONIC, preserving IDs; adaptive RGB565 contrast in renderer. Host audit of 7128 sprite/rotation/style combinations passed. Hardware blank-cell cause not conclusively established.
+P034: 75 logos and 24 flags, reduced red-heavy catalogue. Pack ID 4 retains P033 artwork for old record replay; ID 5 is the revised ICONIC catalogue. Settings skip legacy pack and migrate old selected pack to new. RIGHT on main menu selects 4am logo, A opens About, B returns. Credits include Simple Icons/CoreUI CC0, Fluent Emoji MIT, Duckhive music (supplied pack licence not independently verified), original generated music/FX. Menu music author/licence remains unverified. ARM build and asset uniqueness checks passed; hardware untested.
